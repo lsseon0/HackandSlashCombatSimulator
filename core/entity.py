@@ -4,6 +4,7 @@ Uses component-based architecture for flexibility
 """
 
 import math
+from dataclasses import replace
 from typing import Callable, Dict, Optional, List
 from .components import (
     Transform, Health, Mana, Combat, Movement,
@@ -109,7 +110,9 @@ class Player(Entity):
         super().__init__(character_id, char_data.character_name)
 
         # Store character data
-        self.char_data = char_data
+        # Own copy: the loader shares one object per character, and difficulty
+        # scaling modifies it
+        self.char_data = replace(char_data)
         self.class_type = char_data.class_type
 
         # Initialize components from character data
@@ -385,7 +388,9 @@ class Monster(Entity):
         super().__init__(monster_id, monster_data.monster_name)
 
         # Store monster data
-        self.monster_data = monster_data
+        # Own copy: the loader shares one object per monster type, so scaling
+        # the shared one would compound with every spawn
+        self.monster_data = replace(monster_data)
         self.tier = monster_data.tier
         self.exp_value = monster_data.exp_value
         self.gold_drop = monster_data.gold_drop

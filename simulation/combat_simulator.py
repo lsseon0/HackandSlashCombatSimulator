@@ -173,6 +173,10 @@ class CombatSimulator:
         # Update wave manager
         self.wave_sequence.update(self.delta_time)
 
+        # Set up a wave that just spawned now, not next step: the player acts
+        # first and could otherwise hit monsters before difficulty is applied
+        self._update_monster_ais()
+
         return True
 
     def _execute_player_decision(self, decision: AIDecision):
