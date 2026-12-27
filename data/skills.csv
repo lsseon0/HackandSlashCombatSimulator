@@ -1,0 +1,18 @@
+skill_id,skill_name,skill_type,damage_mult,area_radius,mana_cost,cooldown,effect,description,class_type
+whirlwind,Whirlwind,AOE,1.5,150,30,3.0,spin_attack,Spin attack hitting all nearby enemies,Melee
+cleave,Cleave,Cone,2.0,120,20,2.0,frontal_cone,Powerful frontal arc attack,Melee
+ground_slam,Ground Slam,AOE,1.2,200,40,5.0,knockback,Slam the ground creating shockwave,Melee
+dash,Dash,Movement,0,0,15,1.5,dash_forward,Quick forward dash,Agile
+meteor,Meteor,Ultimate,3.0,250,80,15.0,aoe_explosion,Massive meteor strike,Ranged
+fireball,Fireball,Projectile,2.5,100,25,2.5,fire_damage,Launch a burning fireball,Ranged
+frost_nova,Frost Nova,AOE,1.0,180,35,4.0,slow,Freeze nearby enemies,Ranged
+chain_lightning,Chain Lightning,Chain,1.8,0,30,3.0,chain_damage,Lightning that jumps between enemies,Ranged
+shadow_step,Shadow Step,Movement,0,0,20,2.0,teleport,Teleport to target location,Agile
+backstab,Backstab,Single,3.0,0,25,1.0,critical,Devastating single target attack,Agile
+divine_shield,Divine Shield,Buff,0,0,40,10.0,shield,Temporary invulnerability,Tank
+holy_smite,Holy Smite,AOE,1.8,160,35,4.0,holy_damage,Divine area damage,Tank
+raise_dead,Raise Dead,Summon,0,0,50,8.0,summon_skeleton,Summon skeleton minions,Summoner
+death_coil,Death Coil,Projectile,2.0,0,20,2.0,lifesteal,Dark projectile that heals caster,Summoner
+curse,Curse,Debuff,0,200,30,6.0,weaken,Weaken all nearby enemies,Summoner
+leap_slam,Leap Slam,Movement,1.5,150,35,4.0,leap_attack,Leap to location dealing damage on impact,Melee
+berserk,Berserk,Buff,0,0,30,8.0,damage_boost,Temporarily increase attack damage,Melee

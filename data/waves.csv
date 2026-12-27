@@ -1,0 +1,6 @@
+wave_id,wave_number,spawn_pattern,monster_types,monster_counts,elite_types,elite_counts,boss_type
+wave_1,1,circle,goblin_warrior|skeleton,10|8,,,
+wave_2,2,circle,goblin_warrior|goblin_archer|zombie,10|6|4,orc_berserker,1,
+wave_3,3,random,skeleton|zombie|imp|goblin_archer,12|8|6|4,orc_berserker|dark_mage,2|1,
+wave_4,4,circle,goblin_archer|imp|zombie|skeleton,8|8|6|6,armored_knight|dark_mage|troll_champion,2|2|1,
+wave_5,5,line,skeleton|goblin_warrior|zombie|imp,10|10|8|6,troll_champion|armored_knight|orc_berserker,2|3|2,demon_lord

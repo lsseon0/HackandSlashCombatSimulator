@@ -1,0 +1,13 @@
+monster_id,monster_name,tier,max_health,attack_damage,defense,move_speed,attack_range,attack_pattern,special_ability,exp_value,gold_drop
+goblin_warrior,Goblin Warrior,Trash,50,10,5,100,60,melee,none,10,5
+goblin_archer,Goblin Archer,Trash,40,12,3,80,180,ranged,kiting,12,6
+skeleton,Skeleton,Trash,60,8,8,90,70,melee,swarm,8,4
+zombie,Zombie,Trash,80,15,10,60,60,melee,tank,15,8
+imp,Imp,Trash,45,14,4,110,150,ranged,teleport,12,7
+orc_berserker,Orc Berserker,Elite,150,30,15,110,70,aggressive,charge,50,30
+dark_mage,Dark_Mage,Elite,100,40,8,90,200,caster,aoe_attack,60,35
+armored_knight,Armored Knight,Elite,200,25,30,80,80,defensive,shield,55,32
+troll_champion,Troll Champion,Elite,180,35,20,95,90,melee,regen,58,38
+demon_lord,Demon Lord,Boss,800,50,30,120,100,boss,summon,500,200
+lich_king,Lich King,Boss,700,60,25,100,180,boss,aoe_attack,600,250
+dragon,Ancient Dragon,Boss,1000,70,40,110,120,boss,breath_attack,800,300

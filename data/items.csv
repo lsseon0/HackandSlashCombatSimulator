@@ -1,0 +1,11 @@
+item_id,item_name,item_type,slot,attack_bonus,defense_bonus,mana_bonus,special_effect,description
+sword_of_flames,Sword of Flames,Weapon,weapon,25,0,0,fire_damage,Burning blade that ignites enemies
+staff_of_wisdom,Staff of Wisdom,Weapon,weapon,15,0,50,mana_regen,Increases mana regeneration
+dual_daggers,Dual Daggers,Weapon,weapon,20,0,0,attack_speed,Twin blades for rapid strikes
+holy_mace,Holy Mace,Weapon,weapon,18,5,20,holy_damage,Blessed weapon against undead
+necro_staff,Necromancer's Staff,Weapon,weapon,12,0,60,summon_power,Enhances summoning magic
+plate_armor,Plate Armor,Armor,chest,0,40,0,damage_reduction,Heavy armor for protection
+leather_armor,Leather Armor,Armor,chest,0,20,10,dodge,Light armor with mobility
+mage_robe,Mage Robe,Armor,chest,0,10,40,spell_power,Enchanted robes for spellcasters
+shadow_cloak,Shadow Cloak,Armor,chest,0,15,20,stealth,Cloak of shadows
+paladin_plate,Paladin Plate,Armor,chest,0,35,15,holy_power,Sacred armor of the faithful
