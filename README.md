@@ -1,14 +1,16 @@
-# BattleSimulator V3
+# 핵앤슬래시 웨이브 전투 시뮬레이터
 
-핵앤슬래시 웨이브 전투를 자동으로 돌려 보는 시뮬레이터입니다. AI가 조종하는 캐릭터 한 명이 몬스터 웨이브 5개를 상대로 싸웁니다. 전투를 브라우저에서 관전하거나, 여러 번 돌려 직업별 승률을 비교할 수 있습니다.
+AI가 조종하는 캐릭터 한 명이 몬스터 웨이브 다섯 개를 상대합니다. 직업과 스킬 조합을 바꿔 가며 전투를 관전하고, 여러 판을 돌려 직업별 승률과 도달 웨이브를 비교합니다.
 
 ![Wizard가 웨이브 2에서 Chain Lightning으로 여러 적을 맞히는 전투 화면](docs/images/battle-wizard.jpg)
 
-이런 질문에 답하려고 만들었습니다.
+**다섯 직업은 각각 몇 번째 웨이브까지 버틸까?**
 
-- 이 직업은 이 스킬 조합으로 몇 웨이브까지 버티는가
-- 체력과 마나는 언제 바닥나고, 포션은 언제 쓰는가
-- CSV의 수치 하나를 바꾸면 승률이 어떻게 달라지는가
+보통 난이도에서 같은 시드 6개로 각 직업을 시험했습니다. Barbarian과 Paladin은 6회 모두 마지막 웨이브를 통과했습니다. Wizard는 4~5번째, Assassin은 3~4번째, Necromancer는 3번째 웨이브에서 멈췄습니다.
+
+[난이도별 결과](#현재-밸런스) · [전투 화면 읽는 법](#전투-보기) · [실행 방법](#빠른-시작)
+
+전투를 재생하면 체력과 마나가 바닥나는 시점, 포션을 쓰는 순간을 확인할 수 있습니다. [스킬 수치](#수치-바꾸기)를 하나씩 바꿔 같은 조건에서 다시 비교해 보세요.
 
 ## 목차
 
@@ -25,8 +27,8 @@
 ## 빠른 시작
 
 ```bash
-git clone https://github.com/lsseon0/BattleSimulator_V3.git
-cd BattleSimulator_V3
+git clone https://github.com/lsseon0/HackandSlashCombatSimulator.git
+cd HackandSlashCombatSimulator
 python run_web.py
 ```
 
@@ -245,3 +247,4 @@ test_*.py        AI, 포션, 난이도 동작을 확인하는 스크립트
 
 - [AI 개선](AI_IMPROVEMENTS_README.md), [최종 AI 개선](FINAL_AI_IMPROVEMENTS.md), [포션 시스템](POTION_SYSTEM_README.md): 작성 당시의 설계 문서라 현재 코드와 다른 부분이 있습니다.
 - `README_CHECK_REPORT.html`: 위 문서와 실제 구현을 대조하고 버그를 고친 기록입니다. 내려받아 브라우저로 여세요.
+
