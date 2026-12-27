@@ -2,7 +2,9 @@
 
 AI가 조종하는 캐릭터 한 명이 몬스터 웨이브 다섯 개를 상대합니다. 직업과 스킬 조합을 바꿔 가며 전투를 관전하고, 여러 판을 돌려 직업별 승률과 도달 웨이브를 비교합니다.
 
-![Wizard가 웨이브 2에서 Chain Lightning으로 여러 적을 맞히는 전투 화면](docs/images/battle-wizard.jpg)
+![마법사가 3번째 웨이브에서 연쇄 번개와 메테오로 몬스터를 상대하는 장면](docs/images/wizard-wave.gif)
+
+*Wizard · 보통 난이도 · 시드 2 · 29.28초부터 8초간 재생합니다. [2번째 웨이브 전체 화면](docs/images/battle-wizard.jpg)*
 
 **다섯 직업은 각각 몇 번째 웨이브까지 버틸까?**
 
